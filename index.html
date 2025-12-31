@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Innovative Chat UI</title>
+  <style>
+    /* General Body Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background-color: #f7f7f7;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .chat-container {
+      width: 400px;
+      background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+      border-radius: 15px;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* Chat Header */
+    .chat-header {
+      background-color: #4CAF50;
+      padding: 15px;
+      color: white;
+      text-align: center;
+      font-size: 20px;
+      font-weight: bold;
+      border-bottom: 2px solid #fff;
+    }
+
+    /* Chat Messages Area */
+    .chat-box {
+      flex-grow: 1;
+      padding: 15px;
+      overflow-y: auto;
+      padding-right: 10px;
+    }
+
+    .message {
+      margin-bottom: 10px;
+      display: flex;
+      align-items: flex-start;
+    }
+
+    .message.left {
+      justify-content: flex-start;
+    }
+
+    .message.right {
+      justify-content: flex-end;
+    }
+
+    .message-bubble {
+      max-width: 70%;
+      padding: 10px 15px;
+      border-radius: 15px;
+      background-color: #fff;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+      font-size: 14px;
+      line-height: 1.4;
+    }
+
+    .message.left .message-bubble {
+      background-color: #f1f1f1;
+    }
+
+    .message.right .message-bubble {
+      background-color: #4CAF50;
+      color: white;
+    }
+
+    /* Footer with Input */
+    .chat-footer {
+      display: flex;
+      padding: 10px;
+      background-color: #fff;
+      border-top: 2px solid #ddd;
+    }
+
+    .chat-input {
+      flex-grow: 1;
+      padding: 10px;
+      border: 2px solid #ddd;
+      border-radius: 25px;
+      font-size: 14px;
+      outline: none;
+      transition: border-color 0.3s;
+    }
+
+    .chat-input:focus {
+      border-color: #4CAF50;
+    }
+
+    .send-btn {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 50%;
+      margin-left: 10px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .send-btn:hover {
+      background-color: #45a049;
+    }
+  </style>
+</head>
+<body>
+  <div class="chat-container">
+    <div class="chat-header">
+      <h2>Chat Room</h2>
+    </div>
+
+    <div class="chat-box">
+      <div class="message left">
+        <div class="message-bubble">
+          <p>Hello, how are you?</p>
+        </div>
+      </div>
+      <div class="message right">
+        <div class="message-bubble">
+          <p>I'm good, thanks! How about you?</p>
+        </div>
+      </div>
+      <div class="message left">
+        <div class="message-bubble">
+          <p>I'm doing great, thanks for asking!</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="chat-footer">
+      <input type="text" class="chat-input" placeholder="Type a message..." />
+      <button class="send-btn">Send</button>
+    </div>
+  </div>
+</body>
+</html>
